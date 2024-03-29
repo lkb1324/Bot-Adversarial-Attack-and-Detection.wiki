@@ -1,8 +1,8 @@
 #### [TDSC’21] He X, Gong Q, Chen Y, et al. DatingSec: Detecting malicious accounts in dating apps using a content-based attention network.
 
 一种混合模型用于检测dating app中的恶意用户。实验设计部分针对模型鲁棒性进行了对对抗样本的检测。通过增加不同比例的manipulated sample分析模型效果的下降情况。注意区分malicious user和poisoned user：
-**poisoned user：**注入误导信息但是被标记为合法用户，用以扰乱检测训练
-**malicious user：**正常的恶意用户
+poisoned user：注入误导信息但是被标记为合法用户，用以扰乱检测训练
+malicious user：正常的恶意用户
 
 #### [WebSci’19] Cresci S, Petrocchi M, Spognardi A, et al. Better safe than sorry: an adversarial approach to improve social bot detection. 
 
