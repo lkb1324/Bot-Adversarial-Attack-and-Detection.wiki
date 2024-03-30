@@ -8,3 +8,6 @@ malicious user：正常的恶意用户
 
 设计算法模仿bot进化，并根据进化后的bot特征提出检测方法，目的是通过预测bot的进化模式，主动提升检测算法能力
 
+#### [MM'23] Wang L, Qiao X, Xie Y, et al. My Brother Helps Me: Node Injection Based Adversarial Attack on Social Bot Detection.
+
+基于单点注入的黑盒攻击，能够有效攻击一类利用节点属性与图结构进行bot检测的GCN模型，通过合理设计替代模型，并利用对抗攻击的可转移性实现黑盒攻击，单点注入保证了攻击的不可感知
