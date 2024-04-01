@@ -11,3 +11,7 @@ malicious user：正常的恶意用户
 #### [MM'23] Wang L, Qiao X, Xie Y, et al. My Brother Helps Me: Node Injection Based Adversarial Attack on Social Bot Detection.
 
 基于单点注入的黑盒攻击，能够有效攻击一类利用节点属性与图结构进行bot检测的GCN模型，通过合理设计替代模型，并利用对抗攻击的可转移性实现黑盒攻击，单点注入保证了攻击的不可感知
+
+#### [UBMK'20] Are we secure from bots? Investigating vulnerabilities of Botometer.
+
+bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非公开数据集验证流行的基于机器学习的bot分类器Botometer的安全性。构建的机器人确实能够绕过botometer的检测，但是只揭露了现有detection的短板，没有给出进一步的分析与建议
