@@ -15,3 +15,6 @@ malicious user：正常的恶意用户
 #### [UBMK'20] Are we secure from bots? Investigating vulnerabilities of Botometer.
 
 bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非公开数据集验证流行的基于机器学习的bot分类器Botometer的安全性。构建的机器人确实能够绕过botometer的检测，但是只揭露了现有detection的短板，没有给出进一步的分析与建议
+#### [Technologies2020] Kantartopoulos P, Pitropakis N, Mylonas A, et al. Exploring adversarial attacks and defences for fake twitter account detection[J]. 
+针对machine learning classifier的bot detection算法的adversarial attack的分析与对策
+提出两种针对分类器的对抗攻击，并提出解决对策：检测数据集中存在的有毒数据
