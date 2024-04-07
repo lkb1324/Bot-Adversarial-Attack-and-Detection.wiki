@@ -24,4 +24,6 @@ bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非
 一个基于Github数据集与XGBoost的开源项目GFI推荐机器人，利用github API完成数据集定期更新维护和模型迭代训练，提供推荐内容调整的超参数并完善用户应用程序。
 takeaways：是一个基于平台功能，用户属性与问题需求的良性机器人，其功能与平台需求紧耦合。
 #### [ESEC/FSE'22] Hao He, Haonan Su, Wenxin Xiao, Runzhi He, and Minghui Zhou. GFI-Bot: Automated Good First Issue Recommendation on GitHub. Proc. of ESEC/FSE, 2022.
+利用社交机器人模拟抑郁症患者，弥补与抑郁症患者本人直接接触的social contact形式对抑郁症干预治疗的效果研究，并规避真实接触中可能存在的风险用于提供社会接触的治疗支持
+
 
