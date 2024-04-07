@@ -19,7 +19,7 @@ bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非
 #### [KDD Explorations'21] Liu N, Du M, Guo R, et al. Adversarial attacks and defenses: An interpretation perspective[J]. ACM SIGKDD Explorations Newsletter'21.
 从机器学习与深度学习的可解释性角度理解对抗性攻击与防御。本文将深度学习模型的可解释性分为两个层次：特征级解释与模型模块功能级解释，将特征级与模块功能级的的模型原理转化为人类能够理解的术语，同时对对抗性攻击进行分类分析，从模型解释的角度理解对抗性攻击与防御的最新发展
 
-### Bot良性攻击
+### 良性Bot应用
 #### [CHI'20] Taewan Kim, Mintra Ruensuk, and Hwajung Hong. 2020. In Helping a Vulnerable Bot, You Help Yourself: Designing a Social Bot as a Care-Receiver to Promote Mental Health and Reduce Stigma. Proc. of ACM CHI, 2020.
 #### [ESEC/FSE'22] Hao He, Haonan Su, Wenxin Xiao, Runzhi He, and Minghui Zhou. GFI-Bot: Automated Good First Issue Recommendation on GitHub. Proc. of ESEC/FSE, 2022.
 
