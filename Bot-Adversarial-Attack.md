@@ -18,3 +18,7 @@ bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非
 #### [Technologies2020] Kantartopoulos P, Pitropakis N, Mylonas A, et al. Exploring adversarial attacks and defences for fake twitter account detection[J]. 
 针对machine learning classifier的bot detection算法的adversarial attack的分析与对策
 提出两种针对分类器的对抗攻击，并提出解决对策：检测数据集中存在的有毒数据
+#### [KDD Explorations'21] Liu N, Du M, Guo R, et al. Adversarial attacks and defenses: An interpretation perspective[J]. ACM SIGKDD Explorations Newsletter'21.
+从机器学习与深度学习的可解释性角度理解对抗性攻击与防御。本文将深度学习模型的可解释性分为两个层次：特征级解释与模型模块功能级解释，将特征级与模块功能级的的模型原理转化为人类能够理解的术语，同时对对抗性攻击进行分类分析，从模型解释的角度理解对抗性攻击与防御的最新发展
+
+
