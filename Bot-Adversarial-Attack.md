@@ -4,7 +4,7 @@
 poisoned user：注入误导信息但是被标记为合法用户，用以扰乱检测训练
 malicious user：正常的恶意用户
 
-###Bot检测工作脆弱性分析
+### Bot检测工作脆弱性分析
 #### [UBMK'20] Are we secure from bots? Investigating vulnerabilities of Botometer.
 bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非公开数据集验证流行的基于机器学习的bot分类器Botometer的安全性。构建的机器人确实能够绕过botometer的检测，但是只揭露了现有detection的短板，没有给出进一步的分析与建议
 
