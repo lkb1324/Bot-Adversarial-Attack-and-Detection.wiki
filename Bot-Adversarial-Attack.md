@@ -5,13 +5,17 @@ poisoned user：注入误导信息但是被标记为合法用户，用以扰乱�
 malicious user：正常的恶意用户
 
 ### Bot检测中基于community detection的工作
-#### [WWW'23] Li S, Zhao C, Li Q, et al. BotFinder: a novel framework for social bots detection in online social networks based on graph embedding and community detection[J]. 采用基于社区检测的无监督方法对检测结果进行修正，进一步提升模型性能。
+#### [WWW'23] Li S, Zhao C, Li Q, et al. BotFinder: a novel framework for social bots detection in online social networks based on graph embedding and community detection[J]. 
+采用基于社区检测的无监督方法对检测结果进行修正，进一步提升模型性能。
 
-#### [TDSC'24] Liu F, Yang C, Li Z, et al. Accou2vec: A Social Bot Detection Model Based on Community Walk[J]. 对社交图进行社区检测，将其划分为多个子图，以此辨别并切断机器人与人类节点之间的联系
+#### [TDSC'24] Liu F, Yang C, Li Z, et al. Accou2vec: A Social Bot Detection Model Based on Community Walk[J]. 
+对社交图进行社区检测，将其划分为多个子图，以此辨别并切断机器人与人类节点之间的联系
 
-#### [Inf Sys'22] Pham P, Nguyen L T T, Vo B, et al. Bot2Vec: A general approach of intra-community oriented representation learning for bot detection in different types of social networks[J]. 对Node2Vec的采样策略进行改进，通过将节点邻域的采样限制在节点所处的社区内有效保留了节点的社区内部结构属性
+#### [Inf Sys'22] Pham P, Nguyen L T T, Vo B, et al. Bot2Vec: A general approach of intra-community oriented representation learning for bot detection in different types of social networks[J]. 
+对Node2Vec的采样策略进行改进，通过将节点邻域的采样限制在节点所处的社区内有效保留了节点的社区内部结构属性
 
-####  [TOIS'20]Mendoza M, Tesconi M, Cresci S. Bots in social and interaction networks: detection and impact estimation[J].不是标准的community detection但是利用了pairwise similarity和基于此的proximity graph进行label propagation。
+####  [TOIS'20]Mendoza M, Tesconi M, Cresci S. Bots in social and interaction networks: detection and impact estimation[J].
+不是标准的community detection但是利用了pairwise similarity和基于此的proximity graph进行label propagation。
 
 ### Bot检测工作脆弱性分析
 #### [UBMK'20] Are we secure from bots? Investigating vulnerabilities of Botometer.
