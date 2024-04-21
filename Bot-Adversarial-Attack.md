@@ -11,6 +11,8 @@ malicious user：正常的恶意用户
 
 #### [Inf Sys'22] Pham P, Nguyen L T T, Vo B, et al. Bot2Vec: A general approach of intra-community oriented representation learning for bot detection in different types of social networks[J]. 对Node2Vec的采样策略进行改进，通过将节点邻域的采样限制在节点所处的社区内有效保留了节点的社区内部结构属性
 
+####  [TOIS'20]Mendoza M, Tesconi M, Cresci S. Bots in social and interaction networks: detection and impact estimation[J].不是标准的community detection但是利用了pairwise similarity和基于此的proximity graph进行label propagation。
+
 ### Bot检测工作脆弱性分析
 #### [UBMK'20] Are we secure from bots? Investigating vulnerabilities of Botometer.
 bot数据集构建与算法vulnerability检测:利用研发的bot数据集而非公开数据集验证流行的基于机器学习的bot分类器Botometer的安全性。构建的机器人确实能够绕过botometer的检测，但是只揭露了现有detection的短板，没有给出进一步的分析与建议
