@@ -8,3 +8,15 @@
 
 实验验证：在两个大规模真实社交网络上进行了广泛的实验，结果表明所提出的方法在预测锚点链接方面优于现有最先进模型。
 
+
+### [CIKM'16] ASNets : A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling.
+
+文章强调了跨社交网络用户对齐的重要性。构建Twitter-Weibo，Facebook-Douban两个对齐数据集，进行用户信息匿名化处理，并且只保留社交关系信息，以消除统计信息在链接预测的dominance.
+
+文章分析了不同网络间的一致性，包括用户名、社交联系和UGCs的一致性。通过编辑距离、Jaccard相似性系数和主题模型等方法来衡量这些一致性。
+
+网络对齐评估：使用ASNets数据集评估了几种最先进的社交网络对齐方法，包括MNA、MAH、MOBIUS和直接基于用户名对齐的方法。
+
+未来研究方向：文章提出了几个可以利用ASNets数据集的潜在研究方向，包括跨平台用户建模、保护用户匿名性的策略和多网络分析。
+
+
