@@ -11,7 +11,7 @@
 
 ### [CIKM'16] ASNets : A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling.
 
-文章强调了跨社交网络用户对齐的重要性。构建Twitter-Weibo，Facebook-Douban两个对齐数据集，进行用户信息匿名化处理，并且只保留社交关系信息，以消除统计信息在链接预测的dominance.
+文章强调了跨社交网络用户对齐的重要性。构建Twitter-Facebook，Weibo-Douban两个对齐数据集，进行用户信息匿名化处理，并且只保留社交关系信息，以消除统计信息在链接预测的dominance.
 
 文章分析了不同网络间的一致性，包括用户名、社交联系和UGCs的一致性。通过编辑距离、Jaccard相似性系数和主题模型等方法来衡量这些一致性。
 
