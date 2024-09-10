@@ -65,4 +65,6 @@ CrossMNA考虑了多网络场景，提炼两种类型的节点嵌入向量：int
 Weibo-Douban Twitter-Facebook数据集
 
 
+### [AAAI'14] Mapping Users across Networks by Manifold Alignment on Hypergraph
 
+利用超图模型来捕捉用户间的高阶关系，如多个用户加入同一兴趣小组或参与同一活动，基于此提出了一个新的半监督嵌入框架MAH，将用户嵌入到一个共同的低维空间中，通过比较嵌入空间中用户之间的距离来推断对应关系。
