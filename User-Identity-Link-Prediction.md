@@ -60,5 +60,9 @@ CrossMNA考虑了多网络场景，提炼两种类型的节点嵌入向量：int
 
 数据集：来自arxiv、twitter等网络平台
 
+### [CIKM'16] ASNets：A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling
+
+Weibo-Douban Twitter-Facebook数据集
+
 
 
