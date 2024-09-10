@@ -43,7 +43,22 @@
 
 实验数据集：Twitter和Foursquare，API收集了用户的社交关系、发布的内容（如推文和签到）、位置信息以及时间戳等数据。同时利用用户在两个平台上的公共信息来识别和标注已知的锚链接。
 
+### [ICJAI'16] Predict Anchor Links across Social Networks via an Embedding Approach.
 
+利用网络拓扑结构嵌入进行anchor link预测。可取之处是设计了子网划分的采样策略，保证子网中边的稀疏性和两个子网的重叠率。
+
+### [KDD'13] Predict Anchor Links across Social Networks via an Embedding Approach.
+
+设计了MOBIUS，用于在社交媒体网站上寻找个人身份之间的映射，依靠识别用户独特行为模式作为预测信息
+
+
+### [WWW'19] Cross-Network Embedding for Multi-Network Alignment
+
+提出了跨网络嵌入方法CrossMNA，仅通过研究结构信息来解决多网络对准问题
+
+CrossMNA考虑了多网络场景，提炼两种类型的节点嵌入向量：inter-vector用于网络对齐，intra-vector用于其他下游网络分析任务的
+
+数据集：来自arxiv、twitter等网络平台
 
 
 
