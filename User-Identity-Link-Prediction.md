@@ -68,3 +68,11 @@ Weibo-Douban Twitter-Facebook数据集
 ### [AAAI'14] Mapping Users across Networks by Manifold Alignment on Hypergraph
 
 利用超图模型来捕捉用户间的高阶关系，如多个用户加入同一兴趣小组或参与同一活动，基于此提出了一个新的半监督嵌入框架MAH，将用户嵌入到一个共同的低维空间中，通过比较嵌入空间中用户之间的距离来推断对应关系。
+
+### [WWW'14] Zhong, C., Salehi, M., Shah, S., Cobzarenco, M., Sastry, N., & Cha, M. Social Bootstrapping: Developing Social Communities by Borrowing from Established Social Networks. WWW'14.
+
+**社交引导**：从已有社交平台**复制用户关系**，建立新的在线社区。**保证社交关系还原度**
+
+关注了三个衡量社交结构保持程度的指标对复制好友连接关系的反应。首先确定的结论是复制用户链接（社交引导）到新的在线社区上是能够帮助提升用户粘性，增强新的在线社区服务质量的。同时比较了用户新创建的本地链接和复制链接对在线社区的作用，发现用户在新的在线社区主动创建的本地连接是更有助于保留用户粘性与活性的，复制链接的收益存在边际递减。
+
+随机bootstrapping：已一定的概率采样节点和采样边，并且两个采样概率独立分布
