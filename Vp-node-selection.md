@@ -1,2 +1,2 @@
 [WWW'13] Lou T, Tang J. Mining structural hole spanners through information diffusion in social networks[C]//Proceedings of the 22nd international conference on World Wide Web. 2013: 825-836.
-提出了两个寻找SHS的算法，分别是基于信息论（连接了最重要用户和在尽可能多的社区中活跃）和基于最小割理论的，并证明了算法的可行性与收敛性。
+提出了两个寻找SHS的算法，分别是基于信息论（连接了最重要用户和在尽可能多的社区中活跃）和基于最小割理论（移除SHS节点后，网络G中社区C的最小切割的减小可以最大化）的，并证明了算法的可行性与收敛性。
