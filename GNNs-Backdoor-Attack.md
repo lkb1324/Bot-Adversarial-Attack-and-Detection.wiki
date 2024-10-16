@@ -1,0 +1,1 @@
+[USENIX Security 21] Xi Z, Pang R, Ji S, et al. Graph backdoor[C]//30th USENIX Security Symposium (USENIX Security 21). 2021: 1523-1540. 提出用注意力机制优化trigger的生成
