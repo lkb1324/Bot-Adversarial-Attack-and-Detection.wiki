@@ -1,1 +1,3 @@
 [USENIX Security 21] Xi Z, Pang R, Ji S, et al. Graph backdoor[C]//30th USENIX Security Symposium (USENIX Security 21). 2021: 1523-1540. 提出用注意力机制优化trigger的生成
+
+[SACMAT'21] Zhang Z, Jia J, Wang B, et al. Backdoor attacks to graph neural networks[C]//Proceedings of the 26th ACM Symposium on Access Control Models and Technologies. 2021: 15-26.早期研究GNNs backdoor的工作，提出用随机生成的子图作为触发器，并研究了小世界模型，无标度网络等不同类型的子图的效果，发现小世界模型的子图最接近真实的干净网络的结构
