@@ -1,4 +1,4 @@
-WWW'23 Unnoticable backdoor attack
+Dai E, Lin M, Zhang X, et al. Unnoticeable backdoor attacks on graph neural networks[C]//Proceedings of the ACM Web Conference 2023. 2023: 2263-2273.
 
 Li Y, Jiang Y, Li Z, et al. Backdoor learning: A survey[J]. IEEE Transactions on Neural Networks and Learning Systems, 2022, 35(1): 5-22.
 
