@@ -5,3 +5,9 @@ Li Y, Jiang Y, Li Z, et al. Backdoor learning: A survey[J]. IEEE Transactions on
 Liu Y, Ma X, Bailey J, et al. Reflection backdoor: A natural backdoor attack on deep neural networks[C]//Computer Vision–ECCV 2020: 16th European Conference, Glasgow, UK, August 23–28, 2020, Proceedings, Part X 16. Springer International Publishing, 2020: 182-199.利用物理反射模型的数学建模提出反射后门，是对触发器隐蔽性的提升方法
 
 Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965. 用正确标签标记触发器，而不是额外指定目标标签
+
+Liu X, Jia X, Gu J, et al. Does few-shot learning suffer from backdoor attacks?[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2024, 38(18): 19893-19901.针对少样本学习的后门攻击方法FLBA，通过优化触发器的嵌入偏差和生成隐蔽的吸引与排斥微扰，在提高攻击成功率的同时保持模型对干净样本的高准确率与攻击隐蔽性。
+
+An S, Chou S Y, Zhang K, et al. Elijah: Eliminating backdoors injected in diffusion models via distribution shift[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2024, 38(10): 10847-10855.对扩散模型进行后门攻击（输入是高斯噪声，输出是图像），攻击目的是输入干净数据时生成干净图像，输入带有触发器的噪声数据时，输出目标图像。触发器生成：反转触发器在模型推理过程的多个步骤中保持相对分布偏移；后门检测：基于一致性得分和总方差损失；后门移除：设计损失函数减少分布偏移并鼓励干净分布
+
+
