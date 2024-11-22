@@ -11,3 +11,8 @@ Liu X, Jia X, Gu J, et al. Does few-shot learning suffer from backdoor attacks?[
 An S, Chou S Y, Zhang K, et al. Elijah: Eliminating backdoors injected in diffusion models via distribution shift[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2024, 38(10): 10847-10855.对扩散模型进行后门攻击（输入是高斯噪声，输出是图像），攻击目的是输入干净数据时生成干净图像，输入带有触发器的噪声数据时，输出目标图像。触发器生成：反转触发器在模型推理过程的多个步骤中保持相对分布偏移；后门检测：基于一致性得分和总方差损失；后门移除：设计损失函数减少分布偏移并鼓励干净分布
 
 
+
+
+对FedGL进行有效、隐蔽和持久的后门攻击。我们的攻击使用子图作为触发器，并设计了一个自适应触发器生成器，可以导出每个图的有效触发位置和形状。我们的攻击表明，经验防御很难检测/移除我们生成的触发器。
+
+
