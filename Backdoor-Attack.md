@@ -13,6 +13,6 @@ An S, Chou S Y, Zhang K, et al. Elijah: Eliminating backdoors injected in diffus
 Wang, T., Yao, Y., Xu, F., Xu, M., An, S., & Wang, T. (2024). Inspecting Prediction Confidence for Detecting Black-Box Backdoor Attacks. Proceedings of the AAAI Conference on Artificial Intelligence, 38(1), 274-282. 分析：后门攻击会使模型在目标标签上存在统计学上的置信度偏高。DTINSPECTOR通过检查数据样本的预测置信度，对预测结果的转移比率进行异常检测，以识别被后门攻击的模型和感染的标签。
 
 
-对FedGL进行有效、隐蔽和持久的后门攻击。我们的攻击使用子图作为触发器，并设计了一个自适应触发器生成器，可以导出每个图的有效触发位置和形状。我们的攻击表明，经验防御很难检测/移除我们生成的触发器。
+Yang Y, Li Q, Jia J, et al. Distributed backdoor attacks on federated graph learning and certified defenses[J]. arXiv preprint arXiv:2407.08935, 2024.对FedGL进行有效、隐蔽和持久的后门攻击。攻击使用子图作为触发器，并设计了一个自适应触发器生成器，可以导出每个图的有效触发位置和形状。经验防御很难检测/移除生成的触发器。
 
 
