@@ -27,6 +27,8 @@ Yang Y, Li Q, Jia J, et al. Distributed backdoor attacks on federated graph lear
 
 Alexander Turner, Dimitris Tsipras, and Aleksander Madry. 2019. Label-consistent backdoor attacks. arXiv preprint arXiv:1912.02771 (2019).目标标签的中毒样本本身具有的自然属性可能强过触发器，使模型仍然学习到的是目标类别特征而非触发器的存在。使用GAN生成像目标样本但其实分布上难以辨别的中毒样本（插值扰动，使中毒样本插值偏向非目标标签），从而混淆目标类别特征，使触发器的存在成为最主要特征，从而强化后门攻击学习到的内容。
 
+Yi Zeng, Minzhou Pan, et al. Narcissus: A Practical Clean-Label Backdoor Attack with Limited Information. (CCS '23). clean label backdoor的更现实场景。攻击者只需访问目标类别样本和公共分布外数据（POOD），无需依赖完整的训练数据集或非目标类别数据。面向目标类别的触发器优化（inward-pointing noise）使得攻击成本下降，同时确保触发器的鲁棒性。使用 POOD 数据和目标类别样本微调替代模型进行触发器优化，对目标模型架构和训练数据的变化有很强的适应性。
+
 
 
 
