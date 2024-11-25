@@ -16,6 +16,17 @@ Yang Y, Li Q, Jia J, et al. Distributed backdoor attacks on federated graph lear
 
 [CCS'24] Zhang J, Chi J, Li Z, et al. Badmerging: Backdoor attacks against model merging[J]. arXiv preprint arXiv:2408.07362, 2024. Model Merging直接将多个精细调整的特定于任务的模型合并到一个合并模型中，而不需要额外的训练。MM由于合并过程容易受到后门攻击。badmerge是第一个专门为MM设计的后门攻击，允许攻击者通过贡献一个特定于任务的后门模型来破坏整个合并模型。该算法采用了两阶段攻击机制和基于特征插值的损失算法设计适合MM的后门攻击，可以联合攻击者（on-task attack）和其他贡献者（off-task attack）提供的任务，以新颖的攻击设计解决相应的独特挑战。
 
+## clean label backdoor
+
+攻击样本的标签没有被篡改，与目标模型的正常训练样本标签一致。更加隐蔽的后门攻击。
+
+①不涉及数据集的标签更改，不需要攻击者对原始数据集做任何改动，只需新增触发器
+②更加隐蔽，因为看起来是完全合法的，中毒样本不存在分布上的非法改动。
+
+可以在原本的数据集中选择一部分目标标签样本作为中毒样本，也可以合成属于目标标签的样本作为中毒样本。
+
+Alexander Turner, Dimitris Tsipras, and Aleksander Madry. 2019. Label-consistent backdoor attacks. arXiv preprint arXiv:1912.02771 (2019).目标标签的中毒样本本身具有的自然属性可能强过触发器，使模型仍然学习到的是目标类别特征而非触发器的存在。使用GAN生成像目标样本但其实分布上难以辨别的中毒样本（插值扰动，使中毒样本插值偏向非目标标签），从而混淆目标类别特征，使触发器的存在成为最主要特征，从而强化后门攻击学习到的内容。
+
 
 
 
