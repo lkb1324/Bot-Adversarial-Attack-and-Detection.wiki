@@ -29,7 +29,7 @@ Alexander Turner, Dimitris Tsipras, and Aleksander Madry. 2019. Label-consistent
 
 Yi Zeng, Minzhou Pan, et al. Narcissus: A Practical Clean-Label Backdoor Attack with Limited Information. (CCS '23). clean label backdoor的更现实场景。攻击者只需访问目标类别样本和公共分布外数据（POOD），无需依赖完整的训练数据集或非目标类别数据。面向目标类别的触发器优化（inward-pointing noise）使得攻击成本下降，同时确保触发器的鲁棒性。使用 POOD 数据和目标类别样本微调替代模型进行触发器优化，对目标模型架构和训练数据的变化有很强的适应性。
 
-Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965.
+Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965. 针对传统后门攻击的两点创新：①设置隐式触发器，触发器在训练阶段完全隐藏（通过优化触发器的视觉相似性实现），仅在测试阶段揭示；②清洁标签后门攻击，更加隐蔽。
 
 
 
