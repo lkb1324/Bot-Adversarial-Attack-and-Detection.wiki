@@ -18,12 +18,16 @@ Yang Y, Li Q, Jia J, et al. Distributed backdoor attacks on federated graph lear
 
 ## clean label backdoor
 
-攻击样本的标签没有被篡改，与目标模型的正常训练样本标签一致。更加隐蔽的后门攻击。
+将本就属于目标类别的样本作为攻击目标：可以在原本的数据集中选择一部分目标标签样本作为中毒样本，也可以合成属于目标标签的样本作为中毒样本。由于攻击样本的标签没有被篡改，与目标模型的正常训练样本标签一致，因而是更加隐蔽的后门攻击。
 
-①不涉及数据集的标签更改，不需要攻击者对原始数据集做任何改动，只需新增触发器
-②更加隐蔽，因为看起来是完全合法的，中毒样本不存在分布上的非法改动。
+优势：
 
-可以在原本的数据集中选择一部分目标标签样本作为中毒样本，也可以合成属于目标标签的样本作为中毒样本。
+1. 不涉及数据集的标签更改，不需要攻击者对原始数据集做任何改动，只需新增触发器
+2. 更加隐蔽，对被攻击者而言，攻击是完全合法的，中毒样本的真实标签不存在分布上的非法改动
+
+缺点：
+
+1. 由于原始样本的自然特征过于明显，可能掩盖触发器特征，使后门攻击效果减弱
 
 Alexander Turner, Dimitris Tsipras, and Aleksander Madry. 2019. Label-consistent backdoor attacks. arXiv preprint arXiv:1912.02771 (2019).目标标签的中毒样本本身具有的自然属性可能强过触发器，使模型仍然学习到的是目标类别特征而非触发器的存在。使用GAN生成像目标样本但其实分布上难以辨别的中毒样本（插值扰动，使中毒样本插值偏向非目标标签），从而混淆目标类别特征，使触发器的存在成为最主要特征，从而强化后门攻击学习到的内容。
 
@@ -31,6 +35,7 @@ Yi Zeng, Minzhou Pan, et al. Narcissus: A Practical Clean-Label Backdoor Attack 
 
 Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965. 针对传统后门攻击的两点创新：①设置隐式触发器，触发器在训练阶段完全隐藏（通过优化触发器的视觉相似性实现），仅在测试阶段揭示；②清洁标签后门攻击，更加隐蔽。
 
+Souri H, Fowl L, Chellappa R, et al. Sleeper agent: Scalable hidden trigger backdoors for neural networks trained from scratch[J]. Advances in Neural Information Processing Systems, 2022, 35: 19165-19178.
 
 
 
