@@ -4,7 +4,7 @@ Li Y, Jiang Y, Li Z, et al. Backdoor learning: A survey[J]. IEEE Transactions on
 
 Liu Y, Ma X, Bailey J, et al. Reflection backdoor: A natural backdoor attack on deep neural networks[C]//Computer Vision–ECCV 2020: 16th European Conference, Glasgow, UK, August 23–28, 2020, Proceedings, Part X 16. Springer International Publishing, 2020: 182-199.利用物理反射模型的数学建模提出反射后门，是对触发器隐蔽性的提升方法
 
-Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965. 用正确标签标记触发器，而不是额外指定目标标签
+Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965. 针对传统后门攻击的两点创新：①设置隐式触发器，触发器在训练阶段完全隐藏（通过优化触发器的视觉相似性实现），仅在测试阶段揭示；②清洁标签后门攻击，更加隐蔽。
 
 Liu X, Jia X, Gu J, et al. Does few-shot learning suffer from backdoor attacks?[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2024, 38(18): 19893-19901.针对少样本学习的后门攻击方法FLBA，通过优化触发器的嵌入偏差和生成隐蔽的吸引与排斥微扰，在提高攻击成功率的同时保持模型对干净样本的高准确率与攻击隐蔽性。
 
@@ -25,17 +25,40 @@ Yang Y, Li Q, Jia J, et al. Distributed backdoor attacks on federated graph lear
 1. 不涉及数据集的标签更改，不需要攻击者对原始数据集做任何改动，只需新增触发器
 2. 更加隐蔽，对被攻击者而言，攻击是完全合法的，中毒样本的真实标签不存在分布上的非法改动
 
-缺点：
 
-1. 由于原始样本的自然特征过于明显，可能掩盖触发器特征，使后门攻击效果减弱
+#### Alexander Turner, Dimitris Tsipras, and Aleksander Madry. 2019. Label-consistent backdoor attacks. arXiv preprint arXiv:1912.02771 (2019).
 
-Alexander Turner, Dimitris Tsipras, and Aleksander Madry. 2019. Label-consistent backdoor attacks. arXiv preprint arXiv:1912.02771 (2019).目标标签的中毒样本本身具有的自然属性可能强过触发器，使模型仍然学习到的是目标类别特征而非触发器的存在。使用GAN生成像目标样本但其实分布上难以辨别的中毒样本（插值扰动，使中毒样本插值偏向非目标标签），从而混淆目标类别特征，使触发器的存在成为最主要特征，从而强化后门攻击学习到的内容。
+解决clean label attack中，由于原始样本的自然特征过于明显，可能掩盖触发器特征，使后门攻击效果减弱的问题。
 
-Yi Zeng, Minzhou Pan, et al. Narcissus: A Practical Clean-Label Backdoor Attack with Limited Information. (CCS '23). clean label backdoor的更现实场景。攻击者只需访问目标类别样本和公共分布外数据（POOD），无需依赖完整的训练数据集或非目标类别数据。面向目标类别的触发器优化（inward-pointing noise）使得攻击成本下降，同时确保触发器的鲁棒性。使用 POOD 数据和目标类别样本微调替代模型进行触发器优化，对目标模型架构和训练数据的变化有很强的适应性。
+方法：
 
-Saha A, Subramanya A, Pirsiavash H. Hidden trigger backdoor attacks[C]//Proceedings of the AAAI conference on artificial intelligence. 2020, 34(07): 11957-11965. 针对传统后门攻击的两点创新：①设置隐式触发器，触发器在训练阶段完全隐藏（通过优化触发器的视觉相似性实现），仅在测试阶段揭示；②清洁标签后门攻击，更加隐蔽。
+利用生成对抗网络（GAN）的嵌入特性，将目标类图像向不同错误类的图像在潜在空间进行插值，这种对抗扰动可以使训练样本更难分类
 
-Souri H, Fowl L, Chellappa R, et al. Sleeper agent: Scalable hidden trigger backdoors for neural networks trained from scratch[J]. Advances in Neural Information Processing Systems, 2022, 35: 19165-19178.
+然后在插值后的图像仍然属于目标类，在其上应用后门触发，可以在保持标签一致性的同时，使模型在训练过程中更依赖触发来进行分类，也就是凸显了触发器的特征，增加攻击成功的可能性
+
+
+#### Yi Zeng, Minzhou Pan, et al. Narcissus: A Practical Clean-Label Backdoor Attack with Limited Information. (CCS '23). 
+
+现有 clean label 后门攻击过于依赖完整训练集，然而在实际中攻击者难以获取全部信息，限制了攻击的可行性和有效性。
+
+方法：
+
+假设攻击者只需知道目标标签的部分示例样本，和一些公共分布外数据（用于构建代理模型）。利用已知的数据构建模拟的攻击对象模型，通过求解优化问题找到能使目标样本示例更易被预测为目标标签的触发器，从而提高攻击效果，且不依赖非目标类数据。
+
+可以借鉴的地方在于利用目标类的部分样本数据分析规律。
+
+
+#### Souri H, Fowl L, Chellappa R, et al. Sleeper agent: Scalable hidden trigger backdoors for neural networks trained from scratch[J]. Advances in Neural Information Processing Systems, 2022, 35: 19165-19178.
+
+解决clean label后门攻击在黑盒场景（攻击者不知道受害者架构和训练超参数）下难以成功实施的问题。
+
+方法：
+
+对输入数据添加扰动。定义在攻击样本上的对抗损失，和代理模型在正常样本上的训练损失，计算两个损失之间的梯度夹角，当梯度夹角越小，说明两个损失的方向一致，后门攻击能同时兼顾隐蔽性与有效性。通过对正常输入数据加入扰动，来优化这个夹角，从而优化攻击。
+
+存在的问题是，本研究中，扰动是对正常输入数据添加的，而触发器则被作为固定的攻击手段，没有得到优化。可以考虑采取同样的优化思路，但是变量从扰动变为添加的触发器，使得两个损失的梯度方向更匹配。
+
+
 
 
 
